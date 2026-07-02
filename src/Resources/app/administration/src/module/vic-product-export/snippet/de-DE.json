@@ -53,5 +53,12 @@
             "description": "Beschreibung",
             "properties": "Eigenschaften"
         }
+    },
+    "sw-privileges": {
+        "permissions": {
+            "vic_product_export": {
+                "label": "Produkt-Export"
+            }
+        }
     }
 }

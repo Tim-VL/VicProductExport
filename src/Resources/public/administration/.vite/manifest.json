@@ -1,0 +1,11 @@
+{
+  "main.js": {
+    "file": "assets/vic-product-export-DCwXSE1N.js",
+    "name": "vic-product-export",
+    "src": "main.js",
+    "isEntry": true,
+    "css": [
+      "assets/vic-product-export-DlS8A4Q1.css"
+    ]
+  }
+}

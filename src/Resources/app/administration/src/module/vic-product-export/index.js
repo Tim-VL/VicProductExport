@@ -2,6 +2,7 @@ import enGB from './snippet/en-GB.json';
 import deDE from './snippet/de-DE.json';
 import esES from './snippet/es-ES.json';
 
+import './acl';
 import './page/vic-product-export';
 
 Shopware.Locale.extend('en-GB', enGB);
@@ -20,6 +21,9 @@ Shopware.Module.register('vic-product-export', {
         index: {
             component: 'vic-product-export-page',
             path: 'index',
+            meta: {
+                privilege: 'vic_product_export.viewer',
+            },
         },
     },
 
@@ -31,6 +35,7 @@ Shopware.Module.register('vic-product-export', {
             path: 'vic.product.export.index',
             parent: 'sw-catalogue',
             position: 100,
+            privilege: 'vic_product_export.viewer',
         },
     ],
 });

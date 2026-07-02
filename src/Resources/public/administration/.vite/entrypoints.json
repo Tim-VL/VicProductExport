@@ -1,0 +1,25 @@
+{
+  "base": "/bundles/vicproductexport/administration/",
+  "entryPoints": {
+    "vic-product-export": {
+      "css": [
+        "/bundles/vicproductexport/administration/assets/vic-product-export-DlS8A4Q1.css"
+      ],
+      "dynamic": [],
+      "js": [
+        "/bundles/vicproductexport/administration/assets/vic-product-export-DCwXSE1N.js"
+      ],
+      "legacy": false,
+      "preload": []
+    }
+  },
+  "legacy": false,
+  "metadatas": {},
+  "version": [
+    "7.1.0",
+    7,
+    1,
+    0
+  ],
+  "viteServer": null
+}
