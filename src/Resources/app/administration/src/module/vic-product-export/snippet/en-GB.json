@@ -28,10 +28,11 @@
             "custom": "Custom fields"
         },
         "fields": {
-            "name": "Product name",
+            "name": "Name",
             "productNumber": "SKU",
-            "price": "Sales price (incl.vat)",
-            "purchasePrice": "Purchase price (excl.vat)",
+            "price": "Price (gross)",
+            "listPrice": "List price (gross)",
+            "purchasePrice": "Purchase price",
             "stock": "Stock",
             "availableStock": "Available stock",
             "active": "Active",
